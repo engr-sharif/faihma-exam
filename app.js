@@ -128,8 +128,10 @@
             document.getElementById('mainMenu').classList.add('hidden');
             document.getElementById('examScreen').classList.remove('hidden');
             
-            // Start timer
-            startTimer();
+            // Start timer only if enabled
+            if (Config.EXAM_SETTINGS.SHOW_TIMER !== false) {
+                startTimer();
+            }
             
             // Load first question
             loadQuestion();

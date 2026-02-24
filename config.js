@@ -14,6 +14,7 @@ const Config = {
     EXAM_SETTINGS: {
         TIME_LIMIT_MINUTES: 75,
         TIME_LIMIT_SECONDS: 75 * 60,
+        SHOW_TIMER: false,
         QUESTION_COUNT: 50,
         TOTAL_QUESTIONS_AVAILABLE: null, // Will be set from allQuestions.length
         PASSING_SCORE: 75,
